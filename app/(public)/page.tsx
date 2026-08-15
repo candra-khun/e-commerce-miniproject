@@ -1,6 +1,6 @@
 import { createClient } from "@/lib/supabase/server";
 import { Product } from "@/lib/types";
-import ProductCard from "./_components/ProductCard";
+import ProductCard from "@/components/products/ProductCard";
 
 export default async function HomePage() {
   const supabase = await createClient();

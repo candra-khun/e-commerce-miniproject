@@ -1,5 +1,5 @@
 import { createClient } from "@/lib/supabase/server";
-import AdminSidebar from "./_components/AdminSidebar";
+import AdminSidebar from "@/components/admin/AdminSidebar";
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const supabase = await createClient();

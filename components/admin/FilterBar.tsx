@@ -8,7 +8,6 @@ const STATUS_OPTIONS = [
   { value: "", label: "Semua Status" },
   { value: "pending", label: "Pending" },
   { value: "paid", label: "Lunas" },
-
 ];
 
 interface FilterBarProps {

@@ -1,6 +1,6 @@
 import { getDashboardData, DashboardFilters } from "@/app/actions/dashboard";
-import DashboardRealtimeWrapper from "./_components/DashboardRealtimeWrapper";
-import FilterBar from "@/app/admin/_components/FilterBar";
+import DashboardRealtimeWrapper from "@/components/admin/DashboardRealtimeWrapper";
+import FilterBar from "@/components/admin/FilterBar";
 
 export default async function AdminDashboardPage(props: {
   searchParams: Promise<{ status?: string; from?: string; to?: string }>;

@@ -1,5 +1,5 @@
-import Navbar from "./_components/Navbar";
-import CartDrawer from "./_components/CartDrawer";
+import Navbar from "@/components/ui/Navbar";
+import CartDrawer from "@/components/cart/CartDrawer";
 
 export default function PublicLayout({
   children,

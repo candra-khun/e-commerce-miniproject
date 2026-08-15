@@ -1,5 +1,4 @@
 import React from "react";
-import { OrderStatus } from "@/lib/types";
 
 interface RecentOrdersTableProps {
   orders: any[];
@@ -48,7 +47,6 @@ export default function RecentOrdersTable({ orders }: RecentOrdersTableProps) {
                 const displayDate = orderDate.toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
                 const displayTime = orderDate.toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
                 
-                // Kumpulkan nama produk
                 const productNames = order.order_items?.map((item: any) => `${item.product?.name} (x${item.quantity})`).join(", ");
 
                 return (

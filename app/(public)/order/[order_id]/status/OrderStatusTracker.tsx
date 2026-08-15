@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
-import { OrderFull, OrderStatus } from "@/lib/types";
+import { OrderStatus } from "@/lib/types";
 
 interface Props {
   initialOrder: any; // We'll pass the joined data here

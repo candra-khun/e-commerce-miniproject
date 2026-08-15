@@ -7,7 +7,6 @@ interface SalesChartProps {
 }
 
 export default function SalesChart({ data }: SalesChartProps) {
-  // Format tanggal untuk tampilan yang lebih cantik
   const formattedData = data.map(item => {
     const d = new Date(item.date);
     return {

@@ -48,20 +48,18 @@ export default function AdminSidebar({ email }: { email: string }) {
       {/* Nav */}
       <nav className="flex-1 p-4 space-y-1">
         {navItems.map((item) => {
-          const isActive =
-            item.href === "/admin"
-              ? pathname === "/admin"
-              : pathname.startsWith(item.href);
+          const isActive = item.href === "/admin"
+            ? pathname === "/admin"
+            : pathname.startsWith(item.href);
 
           return (
             <Link
               key={item.href}
               href={item.href}
-              className={`flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold transition-all duration-200 ${
-                isActive
-                  ? "bg-indigo-600 text-white shadow-lg shadow-indigo-600/30"
-                  : "text-gray-400 hover:text-white hover:bg-gray-800"
-              }`}
+              className={`flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold transition-all duration-200 ${isActive
+                ? "bg-indigo-600 text-white shadow-lg shadow-indigo-600/30"
+                : "text-gray-400 hover:text-white hover:bg-gray-800"
+                }`}
             >
               <span className={isActive ? "text-white" : "text-gray-500 group-hover:text-white"}>
                 {item.icon}

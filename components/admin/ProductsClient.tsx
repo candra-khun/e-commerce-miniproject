@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import { deleteProduct } from "@/app/actions/products";
 import ProductFormModal from "./ProductFormModal";
-import { Product } from "@/lib/types/database";
+import { Product } from "@/lib/types";
 
 interface ProductsClientProps {
   products: Product[];

@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { createProduct, updateProduct } from "@/app/actions/products";
-import { Product } from "@/lib/types/database";
+import { Product } from "@/lib/types";
 
 interface ProductFormModalProps {
   product?: Product | null;

@@ -1,5 +1,5 @@
 import { getProducts } from "@/app/actions/products";
-import ProductsClient from "./ProductsClient";
+import ProductsClient from "@/components/admin/ProductsClient";
 
 export default async function AdminProductsPage(props: {
   searchParams: Promise<{ page?: string }>;
