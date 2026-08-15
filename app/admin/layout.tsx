@@ -1,0 +1,17 @@
+import { createClient } from "@/lib/supabase/server";
+import AdminSidebar from "./_components/AdminSidebar";
+
+export default async function AdminLayout({ children }: { children: React.ReactNode }) {
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  const email = user?.email ?? "";
+
+  return (
+    <div className="flex min-h-screen bg-gray-50">
+      <AdminSidebar email={email} />
+      <div className="flex-1 overflow-x-hidden">
+        {children}
+      </div>
+    </div>
+  );
+}

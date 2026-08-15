@@ -32,6 +32,7 @@ Mengacu ke FR-05, FR-06, FR-07, FR-08, FR-09.
 - Tabel rincian transaksi (produk, quantity, total, waktu, status), dengan Supabase Realtime subscription agar update otomatis tanpa reload.
 - Ringkasan statistik: total penjualan, jumlah order, produk terlaris.
 - Grafik tren penjualan (chart library, mis. Recharts) berbasis data `order` & `order_item`.
+- CRUD produk
 
 ### Fase 3 — Integrasi Pembayaran & Webhook
 Mengacu ke FR-04.
