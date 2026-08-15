@@ -7,9 +7,10 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const email = user?.email ?? "";
 
   return (
-    <div className="flex min-h-screen bg-gray-50">
+    <div className="flex flex-col md:flex-row min-h-screen bg-gray-50 font-sans">
       <AdminSidebar email={email} />
-      <div className="flex-1 overflow-x-hidden">
+      {/* On mobile, add padding-top so the fixed header doesn't cover content */}
+      <div className="flex-1 overflow-x-hidden pt-16 md:pt-0">
         {children}
       </div>
     </div>

@@ -23,24 +23,24 @@ export default function RecentOrdersTable({ orders }: RecentOrdersTableProps) {
   };
 
   return (
-    <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
-      <div className="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
-        <h3 className="text-lg font-bold text-gray-900">Pesanan Masuk</h3>
-        <span className="text-sm text-gray-500 bg-gray-100 px-3 py-1 rounded-full">{orders.length} Transaksi</span>
+    <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden font-sans">
+      <div className="p-6 border-b border-gray-100 flex justify-between items-center bg-white">
+        <h3 className="text-xl font-bold text-gray-900 tracking-tight">Pesanan Masuk</h3>
+        <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-4 py-1.5 rounded-full uppercase tracking-wider">{orders.length} Transaksi</span>
       </div>
       
       <div className="overflow-x-auto">
         <table className="w-full text-left border-collapse">
           <thead>
-            <tr className="bg-white border-b border-gray-100">
-              <th className="py-4 px-6 font-semibold text-sm text-gray-500">Order ID & Waktu</th>
-              <th className="py-4 px-6 font-semibold text-sm text-gray-500">Pelanggan</th>
-              <th className="py-4 px-6 font-semibold text-sm text-gray-500">Produk</th>
-              <th className="py-4 px-6 font-semibold text-sm text-gray-500">Total</th>
-              <th className="py-4 px-6 font-semibold text-sm text-gray-500 text-right">Status</th>
+            <tr className="bg-gray-50/50 border-b border-gray-100">
+              <th className="py-4 px-6 font-semibold text-xs text-gray-500 uppercase tracking-wider">Order ID & Waktu</th>
+              <th className="py-4 px-6 font-semibold text-xs text-gray-500 uppercase tracking-wider">Pelanggan</th>
+              <th className="py-4 px-6 font-semibold text-xs text-gray-500 uppercase tracking-wider">Produk</th>
+              <th className="py-4 px-6 font-semibold text-xs text-gray-500 uppercase tracking-wider">Total</th>
+              <th className="py-4 px-6 font-semibold text-xs text-gray-500 uppercase tracking-wider text-right">Status</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-gray-50">
+          <tbody className="divide-y divide-gray-100">
             {orders.length > 0 ? (
               orders.map((order) => {
                 const orderDate = new Date(order.updated_at);

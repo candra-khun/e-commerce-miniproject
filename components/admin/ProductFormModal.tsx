@@ -106,7 +106,7 @@ export default function ProductFormModal({ product, onClose }: ProductFormModalP
               required
               defaultValue={product?.name}
               placeholder="e.g. Kaos Polos Premium"
-              className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
+              className="w-full px-4 py-3 rounded-xl border border-gray-200 text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
             />
           </div>
 
@@ -123,7 +123,7 @@ export default function ProductFormModal({ product, onClose }: ProductFormModalP
                 required
                 defaultValue={product?.price}
                 placeholder="50000"
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
               />
             </div>
             <div>
@@ -136,7 +136,7 @@ export default function ProductFormModal({ product, onClose }: ProductFormModalP
                 required
                 defaultValue={product?.stok}
                 placeholder="10"
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm"
               />
             </div>
           </div>
@@ -150,7 +150,7 @@ export default function ProductFormModal({ product, onClose }: ProductFormModalP
               rows={3}
               defaultValue={product?.description ?? ""}
               placeholder="Tulis deskripsi produk..."
-              className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm resize-none"
+              className="w-full px-4 py-3 rounded-xl border border-gray-200 text-gray-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all text-sm resize-none"
             />
           </div>
 

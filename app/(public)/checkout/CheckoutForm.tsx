@@ -120,7 +120,7 @@ export default function CheckoutForm({ midtransClientKey }: { midtransClientKey:
                 name="name"
                 required
                 disabled={loading}
-                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50"
+                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 text-gray-900 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50"
                 placeholder="John Doe"
               />
             </div>
@@ -132,7 +132,7 @@ export default function CheckoutForm({ midtransClientKey }: { midtransClientKey:
                 name="email"
                 required
                 disabled={loading}
-                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50"
+                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 text-gray-900 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50"
                 placeholder="john@example.com"
               />
             </div>
@@ -144,7 +144,7 @@ export default function CheckoutForm({ midtransClientKey }: { midtransClientKey:
                 required
                 rows={3}
                 disabled={loading}
-                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50 resize-none"
+                className="w-full px-4 py-3 rounded-xl border-gray-300 border bg-gray-50 text-gray-900 focus:bg-white focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition-colors disabled:opacity-50 resize-none"
                 placeholder="Jl. Sudirman No. 123..."
               />
             </div>

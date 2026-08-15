@@ -144,7 +144,7 @@ export default function CartDrawer() {
                       >
                         -
                       </button>
-                      <span className="w-10 text-center text-sm font-medium">
+                      <span className="w-10 text-center text-sm font-bold text-gray-900">
                         {item.quantity}
                       </span>
                       <button
