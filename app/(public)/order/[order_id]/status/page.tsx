@@ -6,10 +6,31 @@ export default async function OrderStatusPage(props: {
   params: Promise<{ order_id: string }>
 }) {
   const params = await props.params;
-  const orderId = params.order_id;
+  let orderId = params.order_id;
   const supabase = await createClient();
 
-  // Fetch initial data securely from server
+  // If orderId from URL is a midtrans_order_id (starts with ORDER-), find the actual UUID first
+  if (orderId.startsWith("ORDER-")) {
+    const { data: idData } = await supabase
+      .from("order")
+      .select("id")
+      .eq("midtrans_order_id", orderId)
+      .single();
+    if (idData) {
+      orderId = idData.id;
+    } else {
+      // Order not found in our DB by Midtrans ID
+      notFound();
+    }
+  }
+
+  // Validate UUID before querying to prevent Postgres 22P02 errors
+  const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  if (!uuidRegex.test(orderId)) {
+    notFound();
+  }
+
+  // Fetch initial data securely from server using UUID
   const { data: order, error } = await supabase
     .from("order")
     .select(`
@@ -23,7 +44,11 @@ export default async function OrderStatusPage(props: {
     .single();
 
   if (error || !order) {
-    console.error("Order not found:", error);
+    if (error && error.code !== "PGRST116") {
+      console.error("Order fetch error:", JSON.stringify(error));
+    } else if (!order && !error) {
+      console.error("Order not found: No data returned");
+    }
     notFound();
   }
 
